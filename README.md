@@ -134,12 +134,6 @@ Note: The included Eclipse classpath expects a `src` source folder. If your file
 - Add secure authentication and access control.
 - Implement automated unit and integration testing.
 
-## Author
-
-**Mahinur E Jannat**
-
-GitHub: [Mahinur-E-Jannat](https://github.com/Mahinur-E-Jannat)
-
 ---
 
 *An academic Java project demonstrating object-oriented programming, collections, date/time handling, and file operations.*
