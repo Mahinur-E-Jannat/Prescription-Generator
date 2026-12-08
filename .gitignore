@@ -1,0 +1,16 @@
+# Java build output
+/bin/
+/out/
+/build/
+/target/
+*.class
+
+# Eclipse workspace metadata
+/.metadata/
+
+# Generated prescription output (may contain personal/health information)
+prescription_*.txt
+
+# Operating-system files
+.DS_Store
+Thumbs.db
